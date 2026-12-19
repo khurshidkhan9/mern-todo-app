@@ -1,0 +1,34 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #222;
+}
+
+.app {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.todo {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.todo h3 {
+    margin-top: 0;
+}
+
+.todo span {
+    color: #16a34a;
+    font-weight: bold;
+}
